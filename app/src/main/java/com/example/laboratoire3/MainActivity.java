@@ -26,7 +26,7 @@ import java.io.IOException;
 
 public class MainActivity extends AppCompatActivity {
     private EditText editTextMessage, editTextMessageCrypte;
-    private int shiftKey = 0; //Clé de décalage à 0 - Test
+    private int shiftKey = 3; // Clé de décalage par défaut (César classique)
     public String nomFichier="monCryptage.txt";
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -47,14 +47,14 @@ public class MainActivity extends AppCompatActivity {
         buttonEncrypt.setOnClickListener(v -> {
             String message = editTextMessage.getText().toString();
             String encryptedMessage = encryptMessage(message, shiftKey);
-            Toast.makeText(this, "Message Crypte", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Message chiffré", Toast.LENGTH_SHORT).show();
             editTextMessageCrypte.setText(encryptedMessage);
         });
 
         buttonDecrypt.setOnClickListener(v -> {
             String message = editTextMessage.getText().toString();
             String decryptedMessage = decryptMessage(message, shiftKey);
-            Toast.makeText(this, "Message Decrypte", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Message déchiffré", Toast.LENGTH_SHORT).show();
 
             editTextMessageCrypte.setText(decryptedMessage);
         });

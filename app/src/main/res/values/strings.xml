@@ -1,3 +1,13 @@
 <resources>
-    <string name="app_name">Laboratoire 3</string>
+    <string name="app_name">Chiffre de César</string>
+    <string name="titre_ecran">Chiffrement de messages</string>
+    <string name="sous_titre_ecran">Saisissez un texte, puis chiffrez-le ou déchiffrez-le avec la clé de décalage choisie dans le menu.</string>
+    <string name="message_clair">Message</string>
+    <string name="message_resultat">Résultat</string>
+    <string name="crypter">Chiffrer</string>
+    <string name="decrypter">Déchiffrer</string>
+    <string name="titre_cle">Clé de décalage</string>
+    <string name="sous_titre_cle">Choisissez un décalage entre 0 et 25. Le même nombre sert à chiffrer et à déchiffrer.</string>
+    <string name="nouvelle_cle">Nouvelle clé (0 à 25)</string>
+    <string name="valider">Valider</string>
 </resources>

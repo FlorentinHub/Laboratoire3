@@ -2,4 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="brand">#5B3FD1</color>
+    <color name="brand_dark">#3F2A9E</color>
+    <color name="brand_soft">#EEEAFE</color>
+    <color name="surface">#F6F5FB</color>
+    <color name="ink">#17142B</color>
+    <color name="ink_muted">#615D78</color>
 </resources>
