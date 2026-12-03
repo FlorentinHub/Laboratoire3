@@ -96,6 +96,10 @@ public class MainActivity extends AppCompatActivity {
     private String ouvrirFichier(String nomFichier) {
         File path = getApplicationContext().getFilesDir();
         File readFrom = new File(path, nomFichier);
+        if (!readFrom.exists()) {
+            Toast.makeText(this, "Aucun message sauvegardé pour l'instant", Toast.LENGTH_SHORT).show();
+            return editTextMessage.getText().toString();
+        }
         byte[] content = new byte[(int)readFrom.length()];
         try {
             FileInputStream stream = new FileInputStream(readFrom);
@@ -103,7 +107,8 @@ public class MainActivity extends AppCompatActivity {
             return new String(content);
         } catch (Exception e) {
             e.printStackTrace();
-            return e.toString();
+            Toast.makeText(this, "Impossible de lire le fichier", Toast.LENGTH_SHORT).show();
+            return editTextMessage.getText().toString();
         }
     }
 
